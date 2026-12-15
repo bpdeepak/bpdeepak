@@ -31,7 +31,11 @@ Microservices that trace a product from raw material to finished good, with a ha
 
 ---
 
-**How I build** &nbsp;·&nbsp; state I can rebuild from a log &nbsp;·&nbsp; a number without an explanation is a guess &nbsp;·&nbsp; the machine proposes, a person decides
+**How I build**
+
+- **State I can rebuild** — every write goes through an outbox, and the graph is a projection of the log.
+- **A number without an explanation is a guess** — every prediction carries SHAP values, and the assistant refuses rather than fill a gap.
+- **The machine proposes, a person decides** — approval queues with mandatory reasons and an audit trail.
 
 <sub>Also on GitHub: [XSS Scanner](https://github.com/bpdeepak/XSS_Scanner) · [Classroom Attendance](https://github.com/bpdeepak/GenAI-Classroom-Attendance-System) · [System Health Monitor](https://github.com/bpdeepak/System-Health-Monitor) · [SecureMed](https://github.com/bpdeepak/SecureMed) · [Digital Twin](https://github.com/bpdeepak/Digital-Twin)</sub>
 
