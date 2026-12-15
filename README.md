@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Deepak B P" width="100%">
-</picture>
+<img src="assets/header.svg" alt="Deepak B P" width="100%">
 
 **Backend engineer in Bengaluru.** I build systems in Go and Python: event-driven graphs, streaming pipelines, and agents that have to explain what they know.
 
