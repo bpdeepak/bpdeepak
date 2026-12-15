@@ -40,7 +40,7 @@ Backend on a cloud contact-centre platform in Go and Python: closed cross-tenant
 
 - **Languages** — Go, Python, Java, TypeScript, Lua, SQL
 - **Backend** — Gin, Flask, FastAPI, SQLAlchemy, Alembic, REST, Server-Sent Events, gRPC, GraphQL, JWT
-- **Data & messaging** — Redis, MySQL, PostgreSQL, Neo4j, Pinecone, Redpanda, RabbitMQ, dbt
+- **Data & messaging** — Redis, MySQL, PostgreSQL, Neo4j, Pinecone, Kafka, Redpanda, RabbitMQ, dbt
 - **AI / ML** — LangGraph, RAG, Ollama, Llama 3, Gemini, LLM evaluations, XGBoost, LightGBM, SHAP
 - **Real-time communications** — SIP, XMPP, IVR, Jitsi (Jigasi, Prosody), FreeSWITCH
 - **Tools & infrastructure** — Docker, Kubernetes (EKS debugging), AWS, Linux/systemd, GitHub Actions, React, Claude Code
