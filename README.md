@@ -17,7 +17,7 @@ Real-time analytics on e-commerce data: order history replayed onto Redpanda, on
 **03 — [Athena](https://github.com/bpdeepak/Athena)** · `Python` `LangGraph` `FastAPI` `Neo4j` `Pinecone` `Next.js` · in development
 LangGraph agents read Jira and Azure DevOps events, keep a living graph of a program beside a vector index, and draft risk alerts for someone to approve. A fault-injection simulator exercises them; Gemini while developing, a local Llama 3 for air-gapped demos.
 
-**04 — [Ethical Sourcing & Provenance Platform](https://github.com/bpdeepak/Ethical-Sourcing-Provenance-Platform)** · `Java` `Spring Boot` `Kafka` `Keycloak` `Kubernetes` `React` · phase 2c of 8
+**04 — [Ethical Sourcing & Provenance Platform](https://github.com/bpdeepak/Ethical-Sourcing-Provenance-Platform)** · `Java` `Spring Boot` `Kafka` `Keycloak` `Kubernetes` `React` · phase 3 of 8
 Microservices that trace a product from raw material to finished good: supplier trust scores that move only through events, a hash-chained ledger on every write, and a trace that walks a garment back to the cotton.
 
 ---
