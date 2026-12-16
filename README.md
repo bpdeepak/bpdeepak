@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Deepak B P" width="100%">
+<img src="assets/header.svg" alt="B P Deepak" width="100%">
 
 **Backend and AI systems engineer in Bengaluru.** I build services in Go and Python: event-driven graphs, streaming pipelines, and agents that have to explain what they know.
 
